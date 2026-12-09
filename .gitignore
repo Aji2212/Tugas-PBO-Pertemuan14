@@ -1,0 +1,9 @@
+# NetBeans
+/build/
+/dist/
+/nbproject/private/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
